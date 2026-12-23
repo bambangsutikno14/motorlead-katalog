@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "published_at": "2026-12-23T16:08:44.028314+00:00",
+  "published_at": "2026-12-23T16:57:05.258183+00:00",
   "dealer": {
     "slug": "pasar-motor-depok",
     "name": "PASAR MOTOR DEPOK",
@@ -9,7 +9,7 @@
     "whatsapp": "628986060661",
     "accent_hex": "#f59e0b",
     "logo_url": "pasar-motor-depok/brand/logo.jpg",
-    "banner_url": ""
+    "banner_url": "pasar-motor-depok/brand/banner.jpg"
   },
   "units": [
     {
