@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "published_at": "2026-12-23T14:40:46.366482+00:00",
+  "published_at": "2026-12-23T15:02:18.449742+00:00",
   "dealer": {
     "slug": "pasar-motor-depok",
     "name": "PASAR MOTOR DEPOK",
     "tagline": "Jual Beli Motor Transparan Bukan Akal Akalan.",
-    "city": "Depok",
+    "city": "",
     "whatsapp": "628986060661",
     "accent_hex": "#f59e0b",
     "logo_url": "pasar-motor-depok/brand/logo.jpg",
