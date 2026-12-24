@@ -1,0 +1,151 @@
+{
+  "published_at": "2026-12-24T22:33:38",
+  "dealer": {
+    "slug": "pasar-motor-depok",
+    "name": "PASAR MOTOR DEPOK",
+    "tagline": "Jual Beli Motor Transparan Bukan Akal Akalan.",
+    "city": "Depok",
+    "whatsapp": "628986060661",
+    "accent_hex": "#f59e0b",
+    "logo_url": "media/brand/logo_8c6cc85b.jpeg",
+    "banner_url": "media/brand/banner_b865a43f.jpg"
+  },
+  "units": [
+    {
+      "id": 5,
+      "brand": "Yamaha",
+      "model": "Vega ZR",
+      "variant": "Karbu",
+      "title": "Yamaha Vega ZR Karbu",
+      "year": "2012",
+      "condition": "Cukup Baik",
+      "documents": "STNK, BPKB",
+      "tax": "Off 2024 Kaleng 2028 BBekasi",
+      "price": 3600000,
+      "location": "Kelapa 2 Depok",
+      "whatsapp": "08986060661",
+      "notes": "1. Mesin sehat gak ngebul\r\n2. Bodi striping orian\r\n3. Cover samping ada yang pecah\r\n4. Stater off",
+      "is_sold": false,
+      "status": "ready",
+      "buyer_note": "",
+      "photos": [
+        "media/motor_5/20261224_190521_8879e2.jpg",
+        "media/motor_5/20261224_190521_f7c924.jpg",
+        "media/motor_5/20261224_190520_8b6210.jpg",
+        "media/motor_5/20261224_190520_435d90.jpg",
+        "media/motor_5/20261224_190521_b85488.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "brand": "Yamaha",
+      "model": "XMAX 250",
+      "variant": "ABS",
+      "title": "Yamaha XMAX 250 ABS",
+      "year": "2018",
+      "condition": "Baik",
+      "documents": "STNK, BPKB, Faktur",
+      "tax": "Off 2025 Kaleng 2028 BTangsel",
+      "price": 46500000,
+      "location": "Kelapa 2 Depok",
+      "whatsapp": "08986060661",
+      "notes": "1. Mesin standar, cvt adem\r\n2. Master rem RPD, Selang rem TDR\r\n3. Bodi repaint abu sesuai stnk, decal arai.\r\n4. Lampu tembak led\r\n5. Filter slim, tutuo kipas cnc",
+      "is_sold": false,
+      "status": "ready",
+      "buyer_note": "",
+      "photos": [
+        "media/motor_4/20261224_185826_e3d750.jpg",
+        "media/motor_4/20261224_185825_c06d74.jpg",
+        "media/motor_4/20261224_185826_25dd4f.jpg",
+        "media/motor_4/20261224_185826_33dee7.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "brand": "Yamaha",
+      "model": "MT25",
+      "variant": "Non ABS",
+      "title": "Yamaha MT25 Non ABS",
+      "year": "2015",
+      "condition": "Baik",
+      "documents": "STNK, BPKB",
+      "tax": "Hidup 2027 Kaleng 2030 RBanyumas",
+      "price": 25500000,
+      "location": "Kelapa 2 Depok",
+      "whatsapp": "08986060661",
+      "notes": "1. Mesin sehat segel \r\n2. Ban depan belakang tebal\r\n3. Full standar no oprek oprek\r\n4. Km odo rendah",
+      "is_sold": false,
+      "status": "ready",
+      "buyer_note": "",
+      "photos": [
+        "media/motor_3/20261224_063736_77a8b4.jpg",
+        "media/motor_3/20261224_063736_52615c.jpg",
+        "media/motor_3/20261224_063735_aedcc3.jpg",
+        "media/motor_3/20261224_063735_307b07.jpg",
+        "media/motor_3/20261224_063735_fbe419.jpg",
+        "media/motor_3/20261224_063736_30b4dd.jpg",
+        "media/motor_3/20261224_063736_e46b79.jpg",
+        "media/motor_3/20261224_063736_17ac9b.jpg",
+        "media/motor_3/20261224_063736_a3dfd4.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "brand": "Yamaha",
+      "model": "Mio",
+      "variant": "Smile",
+      "title": "Yamaha Mio Smile",
+      "year": "2011",
+      "condition": "Baik",
+      "documents": "STNK, BPKB, Faktur",
+      "tax": "Hidup 2027 Kaleng 2031 BDepok cinere",
+      "price": 7100000,
+      "location": "Kelapa 2 Depok",
+      "whatsapp": "08986060661",
+      "notes": "1. Surat lengkap segaris faktur an tangan pertama, pajak hidup kaleng panjang BDepok \r\n2. Mesin segel berkarpet, cvt adem, km rendah \r\n3. Lampu led, kelistrikan normal\r\n4. Ban depan belakang tebal\r\n5. Warna rare hitam violet",
+      "is_sold": false,
+      "status": "ready",
+      "buyer_note": "",
+      "photos": [
+        "media/motor_2/20261223_203325_bf5f96.jpeg",
+        "media/motor_2/20261223_203325_97b2cd.jpeg",
+        "media/motor_2/20261223_203325_58d269.jpeg",
+        "media/motor_2/20261223_203325_612d45.jpeg",
+        "media/motor_2/20261223_203325_d401e3.jpeg"
+      ]
+    },
+    {
+      "id": 1,
+      "brand": "Honda",
+      "model": "Beat",
+      "variant": "Beat FI",
+      "title": "Honda Beat Beat FI",
+      "year": "2013",
+      "condition": "Baik",
+      "documents": "BPKB",
+      "tax": "Off 2024",
+      "price": 6700000,
+      "location": "Kelapa 2 Depok",
+      "whatsapp": "08986060661",
+      "notes": "1. Mesin segel\r\n2. Cvt adem \r\n3. Lampu led\r\n4. Ban depan belakang tebal \r\n5. Bodi striping orian",
+      "is_sold": false,
+      "status": "ready",
+      "buyer_note": "",
+      "photos": [
+        "media/motor_1/20261223_143008_8fc75f.jpeg",
+        "media/motor_1/20261223_143210_e8345b.jpeg",
+        "media/motor_1/20261223_142911_319f6b.jpeg",
+        "media/motor_1/20261223_142911_92eb87.jpeg",
+        "media/motor_1/20261223_142911_7bf4eb.jpeg",
+        "media/motor_1/20261223_143008_0044e0.jpeg"
+      ]
+    }
+  ],
+  "customer_gallery": [
+    {
+      "photo": "media/handover/20261224_190520_8b6210.jpg",
+      "title": "Yamaha Vega ZR Karbu",
+      "buyer": "Serah terima · Kelapa 2 Depok"
+    }
+  ]
+}
