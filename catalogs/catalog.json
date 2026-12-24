@@ -1,5 +1,5 @@
 {
-  "published_at": "2026-12-24T22:41:06",
+  "published_at": "2026-12-24T22:46:41",
   "dealer": {
     "slug": "pasar-motor-depok",
     "name": "PASAR MOTOR DEPOK",
@@ -25,8 +25,8 @@
       "location": "Kelapa 2 Depok",
       "whatsapp": "08986060661",
       "notes": "1. Mesin sehat gak ngebul\r\n2. Bodi striping orian\r\n3. Cover samping ada yang pecah\r\n4. Stater off",
-      "is_sold": false,
-      "status": "ready",
+      "is_sold": true,
+      "status": "terjual",
       "buyer_note": "",
       "photos": [
         "media/motor_5/20261224_190521_8879e2.jpg",
@@ -50,8 +50,8 @@
       "location": "Kelapa 2 Depok",
       "whatsapp": "08986060661",
       "notes": "1. Mesin standar, cvt adem\r\n2. Master rem RPD, Selang rem TDR\r\n3. Bodi repaint abu sesuai stnk, decal arai.\r\n4. Lampu tembak led\r\n5. Filter slim, tutuo kipas cnc",
-      "is_sold": false,
-      "status": "ready",
+      "is_sold": true,
+      "status": "terjual",
       "buyer_note": "",
       "photos": [
         "media/motor_4/20261224_185826_e3d750.jpg",
@@ -142,6 +142,11 @@
     }
   ],
   "customer_gallery": [
+    {
+      "photo": "media/handover/20261224_185825_c06d74.jpg",
+      "title": "Yamaha XMAX 250 ABS",
+      "buyer": "Serah terima · Kelapa 2 Depok"
+    },
     {
       "photo": "media/handover/20261224_190520_8b6210.jpg",
       "title": "Yamaha Vega ZR Karbu",
