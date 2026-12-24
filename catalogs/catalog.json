@@ -1,5 +1,5 @@
 {
-  "published_at": "2026-12-24T23:22:38",
+  "published_at": "2026-12-24T23:26:31",
   "dealer": {
     "slug": "pasar-motor-depok",
     "name": "PASAR MOTOR DEPOK",
@@ -11,55 +11,6 @@
     "banner_url": "media/brand/banner_b865a43f.jpg"
   },
   "units": [
-    {
-      "id": 5,
-      "brand": "Yamaha",
-      "model": "Vega ZR",
-      "variant": "Karbu",
-      "title": "Yamaha Vega ZR Karbu",
-      "year": "2012",
-      "condition": "Cukup Baik",
-      "documents": "STNK, BPKB",
-      "tax": "Off 2024 Kaleng 2028 BBekasi",
-      "price": 3600000,
-      "location": "Kelapa 2 Depok",
-      "whatsapp": "08986060661",
-      "notes": "1. Mesin sehat gak ngebul\r\n2. Bodi striping orian\r\n3. Cover samping ada yang pecah\r\n4. Stater off",
-      "is_sold": true,
-      "status": "terjual",
-      "buyer_note": "",
-      "photos": [
-        "media/motor_5/20261224_230221_46d684.jpg",
-        "media/motor_5/20261224_230221_38f139.jpg",
-        "media/motor_5/20261224_230220_3c245c.jpg",
-        "media/motor_5/20261224_230220_182cfd.jpg",
-        "media/motor_5/20261224_230220_a47bfb.jpg"
-      ]
-    },
-    {
-      "id": 4,
-      "brand": "Yamaha",
-      "model": "XMAX 250",
-      "variant": "ABS",
-      "title": "Yamaha XMAX 250 ABS",
-      "year": "2018",
-      "condition": "Baik",
-      "documents": "STNK, BPKB, Faktur",
-      "tax": "Off 2025 Kaleng 2028 BTangsel",
-      "price": 46500000,
-      "location": "Kelapa 2 Depok",
-      "whatsapp": "08986060661",
-      "notes": "1. Mesin standar, cvt adem\r\n2. Master rem RPD, Selang rem TDR\r\n3. Bodi repaint abu sesuai stnk, decal arai.\r\n4. Lampu tembak led\r\n5. Filter slim, tutuo kipas cnc",
-      "is_sold": true,
-      "status": "terjual",
-      "buyer_note": "",
-      "photos": [
-        "media/motor_4/20261224_230547_504f19.jpg",
-        "media/motor_4/20261224_230547_ce6aa7.jpg",
-        "media/motor_4/20261224_230547_643114.jpg",
-        "media/motor_4/20261224_230547_dd7c62.jpg"
-      ]
-    },
     {
       "id": 3,
       "brand": "Yamaha",
