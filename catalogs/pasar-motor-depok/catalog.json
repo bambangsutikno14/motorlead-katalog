@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "published_at": "2026-12-24T12:06:04.782148+00:00",
+  "published_at": "2026-12-24T12:07:24.235675+00:00",
   "dealer": {
     "slug": "pasar-motor-depok",
     "name": "PASAR MOTOR DEPOK",
@@ -12,6 +12,61 @@
     "banner_url": "pasar-motor-depok/brand/banner.jpg"
   },
   "units": [
+    {
+      "id": 5,
+      "title": "Yamaha Vega ZR Karbu",
+      "brand": "Yamaha",
+      "model": "Vega ZR",
+      "variant": "Karbu",
+      "year": "2012",
+      "price": 3600000,
+      "condition": "Cukup Baik",
+      "documents": "STNK, BPKB",
+      "tax": "Off 2024 Kaleng 2028 BBekasi",
+      "location": "Kelapa 2 Depok",
+      "whatsapp": "628986060661",
+      "notes": "1. Mesin sehat gak ngebul\r\n2. Bodi striping orian\r\n3. Cover samping ada yang pecah\r\n4. Stater off",
+      "photos": [
+        "pasar-motor-depok/photos/5/1.jpg",
+        "pasar-motor-depok/photos/5/2.jpg",
+        "pasar-motor-depok/photos/5/3.jpg",
+        "pasar-motor-depok/photos/5/4.jpg",
+        "pasar-motor-depok/photos/5/5.jpg"
+      ],
+      "marketplace_ad": {
+        "angle": "Fokus Surat & Riwayat",
+        "headline": "Kenapa Yamaha Vega ZR Karbu 2012 sering dicari? Cek detailnya sebelum keduluan",
+        "caption": "Kenapa Yamaha Vega ZR Karbu 2012 sering dicari? Cek detailnya sebelum keduluan.\n\nUrusan dokumen dan pajak sering bikin ragu; ini posisi aktual unitnya apa adanya.\n• Kondisi: Cukup Baik\n• Kelengkapan surat: STNK, BPKB\n• Status pajak: Off 2024 Kaleng 2028 BBekasi\n• Area pantau: Kelapa 2 Depok\n• Catatan mekanik/unit: 1. Mesin sehat gak ngebul\r\n2. Bodi striping orian\r\n3. Cover samping ada yang pecah\r\n4. Stater off\n\nDetail harga, simulasi cek unit, dan jadwal test-ride ada di komentar pertama atau chat langsung.\n\n#jualyamahavegazrkarbu #yamahavegazrkarbu2012 #motorbekaskelapa2depok #motorsecondterawat",
+        "first_comment": "Info Unit — Yamaha Vega ZR Karbu (2012) | Harga: Rp3.600.000 | Surat: STNK, BPKB | Pajak: Off 2024 Kaleng 2028 BBekasi | Lokasi: Kelapa 2 Depok | WA: 628986060661"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Yamaha XMAX 250 ABS",
+      "brand": "Yamaha",
+      "model": "XMAX 250",
+      "variant": "ABS",
+      "year": "2018",
+      "price": 46500000,
+      "condition": "Baik",
+      "documents": "STNK, BPKB, Faktur",
+      "tax": "Off 2025 Kaleng 2028 BTangsel",
+      "location": "Kelapa 2 Depok",
+      "whatsapp": "628986060661",
+      "notes": "1. Mesin standar, cvt adem\r\n2. Master rem RPD, Selang rem TDR\r\n3. Bodi repaint abu sesuai stnk, decal arai.\r\n4. Lampu tembak led\r\n5. Filter slim, tutuo kipas cnc",
+      "photos": [
+        "pasar-motor-depok/photos/4/1.jpg",
+        "pasar-motor-depok/photos/4/2.jpg",
+        "pasar-motor-depok/photos/4/3.jpg",
+        "pasar-motor-depok/photos/4/4.jpg"
+      ],
+      "marketplace_ad": {
+        "angle": "Fokus Surat & Riwayat",
+        "headline": "Kenapa Yamaha XMAX 250 ABS 2018 sering dicari? Cek detailnya sebelum keduluan",
+        "caption": "Kenapa Yamaha XMAX 250 ABS 2018 sering dicari? Cek detailnya sebelum keduluan.\n\nUrusan dokumen dan pajak sering bikin ragu; ini posisi aktual unitnya apa adanya.\n• Kondisi: Baik\n• Kelengkapan surat: STNK, BPKB, Faktur\n• Status pajak: Off 2025 Kaleng 2028 BTangsel\n• Area pantau: Kelapa 2 Depok\n• Catatan mekanik/unit: 1. Mesin standar, cvt adem\r\n2. Master rem RPD, Selang rem TDR\r\n3. Bodi repaint abu sesuai stnk, decal arai.\r\n4. Lampu tembak led\r\n5. Filter slim, tutuo kipas cnc\n\nDetail harga, simulasi cek unit, dan jadwal test-ride ada di komentar pertama atau chat langsung.\n\n#jualyamahaxmax250abs #yamahaxmax250abs2018 #motorbekaskelapa2depok #motorsecondterawat",
+        "first_comment": "Info Unit — Yamaha XMAX 250 ABS (2018) | Harga: Rp46.500.000 | Surat: STNK, BPKB, Faktur | Pajak: Off 2025 Kaleng 2028 BTangsel | Lokasi: Kelapa 2 Depok | WA: 628986060661"
+      }
+    },
     {
       "id": 3,
       "title": "Yamaha MT25 Non ABS",
@@ -102,5 +157,11 @@
       }
     }
   ],
-  "customer_gallery": []
+  "customer_gallery": [
+    {
+      "photo": "media/handover/20261224_190520_8b6210.jpg",
+      "title": "Yamaha Vega ZR Karbu",
+      "buyer": "Serah terima · Kelapa 2 Depok"
+    }
+  ]
 }
