@@ -1,15 +1,16 @@
 {
-  "published_at": "2026-12-25T22:41:09",
+  "schema_version": 2,
+  "published_at": "2026-12-25T22:59:32",
   "dealer": {
     "slug": "pasar-motor-depok",
     "name": "PASAR MOTOR DEPOK",
     "tagline": "Jual Beli Motor Transparan Bukan Akal Akalan.",
+    "address": "Jl. H. Rijin No. 47B RT. 003 RW. 011, Tugu, Cimanggis, Depok, Jawa Barat 16451",
     "city": "Depok",
     "whatsapp": "628986060661",
     "accent_hex": "#f59e0b",
     "logo_url": "media/brand/logo_8c6cc85b.jpeg",
-    "banner_url": "media/brand/banner_b865a43f.jpg",
-    "address": "Jl. H. Rijin No. 47B RT. 003 RW. 011, Tugu, Cimanggis, Depok, Jawa Barat 16451"
+    "banner_url": "media/brand/banner_b865a43f.jpg"
   },
   "units": [
     {
@@ -26,20 +27,21 @@
       "location": "Kelapa 2 Depok",
       "whatsapp": "08986060661",
       "notes": "1. Mesin sehat segel \r\n2. Ban depan belakang tebal\r\n3. Full standar no oprek oprek\r\n4. Km odo rendah",
+      "sold": false,
       "is_sold": false,
       "status": "ready",
-      "buyer_note": "",
       "photos": [
-        "media/motor_3/20261224_063736_77a8b4.jpg",
-        "media/motor_3/20261224_063736_52615c.jpg",
-        "media/motor_3/20261224_063735_aedcc3.jpg",
-        "media/motor_3/20261224_063735_307b07.jpg",
-        "media/motor_3/20261224_063735_fbe419.jpg",
-        "media/motor_3/20261224_063736_30b4dd.jpg",
-        "media/motor_3/20261224_063736_e46b79.jpg",
-        "media/motor_3/20261224_063736_17ac9b.jpg",
-        "media/motor_3/20261224_063736_a3dfd4.jpg"
-      ]
+        "media/units/3/photo_1_20261224_063736_77a8b4.jpg",
+        "media/units/3/photo_2_20261224_063736_52615c.jpg",
+        "media/units/3/photo_3_20261224_063735_aedcc3.jpg",
+        "media/units/3/photo_4_20261224_063735_307b07.jpg",
+        "media/units/3/photo_5_20261224_063735_fbe419.jpg",
+        "media/units/3/photo_6_20261224_063736_30b4dd.jpg",
+        "media/units/3/photo_7_20261224_063736_e46b79.jpg",
+        "media/units/3/photo_8_20261224_063736_17ac9b.jpg",
+        "media/units/3/photo_9_20261224_063736_a3dfd4.jpg"
+      ],
+      "created_at": "2026-12-24T06:37:34.920677"
     },
     {
       "id": 2,
@@ -55,16 +57,17 @@
       "location": "Kelapa 2 Depok",
       "whatsapp": "08986060661",
       "notes": "1. Surat lengkap segaris faktur an tangan pertama, pajak hidup kaleng panjang BDepok \r\n2. Mesin segel berkarpet, cvt adem, km rendah \r\n3. Lampu led, kelistrikan normal\r\n4. Ban depan belakang tebal\r\n5. Warna rare hitam violet",
+      "sold": false,
       "is_sold": false,
       "status": "ready",
-      "buyer_note": "",
       "photos": [
-        "media/motor_2/20261223_203325_bf5f96.jpeg",
-        "media/motor_2/20261223_203325_97b2cd.jpeg",
-        "media/motor_2/20261223_203325_58d269.jpeg",
-        "media/motor_2/20261223_203325_612d45.jpeg",
-        "media/motor_2/20261223_203325_d401e3.jpeg"
-      ]
+        "media/units/2/photo_1_20261223_203325_bf5f96.jpeg",
+        "media/units/2/photo_2_20261223_203325_97b2cd.jpeg",
+        "media/units/2/photo_3_20261223_203325_58d269.jpeg",
+        "media/units/2/photo_4_20261223_203325_612d45.jpeg",
+        "media/units/2/photo_5_20261223_203325_d401e3.jpeg"
+      ],
+      "created_at": "2026-12-23T20:33:25.262535"
     },
     {
       "id": 1,
@@ -80,17 +83,18 @@
       "location": "Kelapa 2 Depok",
       "whatsapp": "08986060661",
       "notes": "1. Mesin segel\r\n2. Cvt adem \r\n3. Lampu led\r\n4. Ban depan belakang tebal \r\n5. Bodi striping orian",
+      "sold": false,
       "is_sold": false,
       "status": "ready",
-      "buyer_note": "",
       "photos": [
-        "media/motor_1/20261223_143008_8fc75f.jpeg",
-        "media/motor_1/20261223_143210_e8345b.jpeg",
-        "media/motor_1/20261223_142911_319f6b.jpeg",
-        "media/motor_1/20261223_142911_92eb87.jpeg",
-        "media/motor_1/20261223_142911_7bf4eb.jpeg",
-        "media/motor_1/20261223_143008_0044e0.jpeg"
-      ]
+        "media/units/1/photo_1_20261223_143008_8fc75f.jpeg",
+        "media/units/1/photo_2_20261223_143210_e8345b.jpeg",
+        "media/units/1/photo_3_20261223_142911_319f6b.jpeg",
+        "media/units/1/photo_4_20261223_142911_92eb87.jpeg",
+        "media/units/1/photo_5_20261223_142911_7bf4eb.jpeg",
+        "media/units/1/photo_6_20261223_143008_0044e0.jpeg"
+      ],
+      "created_at": "2026-12-23T13:29:29.766937"
     }
   ],
   "customer_gallery": []
